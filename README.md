@@ -1,5 +1,14 @@
 # Fetch Robot (Membrane Robot track)
 
+## Project at a glance
+
+Singularity is a Python and Panda3D robotics simulator for fetching objects from natural-language commands. The robot plans from camera frames, depth readings, and its own state. The browser console lets operators run missions, while the evaluation tools record outcomes and reproducible test runs.
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Mapping and navigation](docs/NAVIGATION.md)
+- [Evaluation results](docs/RESULTS.md)
+
+
 A simulated wheeled robot with one front camera fetches objects from plain-English commands. The engine is Panda3D (Python). An agent drives the robot over HTTP and sees only:
 - the robot camera (640x480, 90° field of view, 0.5 m high, tilted 10° down)
 - a depth reading
